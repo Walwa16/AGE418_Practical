@@ -1,0 +1,7 @@
+system:index,CLIMATE_VARIABLE,CORRELATION,DISTRICT,P_VALUE,.geo
+0,Previous-month rainfall,0.8765527220091323,Kondoa,3.9856267553860627E-4,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,Previous-month surface soil moisture,0.8971770383257349,Kondoa,1.8056087219088234E-4,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,Previous-month deeper soil moisture,0.8804866070078899,Kondoa,3.465503341932898E-4,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,Previous-month rainfall,0.8855673524400406,Bahi,2.8719015720391047E-4,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,Previous-month surface soil moisture,0.8401433245962959,Bahi,0.0012070357218618047,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,Previous-month deeper soil moisture,0.7718112168522776,Bahi,0.005388566223335028,"{""type"":""MultiPoint"",""coordinates"":[]}"

@@ -1,0 +1,12 @@
+system:index,BAHI_DEEP,BAHI_NDVI,BAHI_RAINFALL,BAHI_SURFACE,CURRENT_MONTH,KONDOA_DEEP,KONDOA_NDVI,KONDOA_RAINFALL,KONDOA_SURFACE,PREVIOUS_MONTH,.geo
+0,0.352,0.416,203.108,0.347,Feb,0.183,0.527,118.415,0.177,Jan,"{""type"":""MultiPoint"",""coordinates"":[]}"
+1,0.325,0.368,47.724,0.292,Mar,0.186,0.462,30.339,0.148,Feb,"{""type"":""MultiPoint"",""coordinates"":[]}"
+2,0.357,0.368,127.293,0.35,Apr,0.199,0.537,154.6,0.211,Mar,"{""type"":""MultiPoint"",""coordinates"":[]}"
+3,0.384,0.222,33.322,0.353,May,0.278,0.559,91.542,0.274,Apr,"{""type"":""MultiPoint"",""coordinates"":[]}"
+4,0.288,0.201,5.196,0.237,Jun,0.215,0.393,39.91,0.203,May,"{""type"":""MultiPoint"",""coordinates"":[]}"
+5,0.272,0.165,0.305,0.213,Jul,0.154,0.321,3.174,0.105,Jun,"{""type"":""MultiPoint"",""coordinates"":[]}"
+6,0.269,0.15,0.176,0.212,Aug,0.131,0.27,0.795,0.095,Jul,"{""type"":""MultiPoint"",""coordinates"":[]}"
+7,0.267,0.141,0,0.212,Sep,0.123,0.236,0,0.093,Aug,"{""type"":""MultiPoint"",""coordinates"":[]}"
+8,0.265,0.132,0,0.212,Oct,0.12,0.209,0,0.091,Sep,"{""type"":""MultiPoint"",""coordinates"":[]}"
+9,0.263,0.139,0.592,0.212,Nov,0.119,0.225,8.03,0.093,Oct,"{""type"":""MultiPoint"",""coordinates"":[]}"
+10,0.262,0.151,15.659,0.218,Dec,0.118,0.233,11.552,0.093,Nov,"{""type"":""MultiPoint"",""coordinates"":[]}"
